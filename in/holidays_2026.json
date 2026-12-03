@@ -1,10 +1,10 @@
 {
   "timezone": "Asia/Kolkata",
-  "version": "v11_20261103_muhurat_timings",
+  "version": "v12_20261203_full_year_range",
   "range": {
     "start": "2026-01-01",
-    "end": "2026-12-25",
-    "note": "Span of bundled event data. Dates outside this range have no holiday records; the previously declared end of 2027-03-24 over-promised, as no 2027 data is bundled."
+    "end": "2026-12-31",
+    "note": "The 2026 exchange holiday lists cover the whole calendar year, so a 2026 date with no holiday record is a trading day (weekends excepted). Until 2026-12-03 this range ended at 2026-12-25, the date of the last holiday record, which made every question about 26-31 December 2026 fail as 'outside the bundled calendar range' although the 2026 lists name no holiday on those dates. Checked on 2026-12-03 against the NSE holiday master (trading and clearing, all segments): the only December 2026 holiday is 25 December. No 2027 data is in this file."
   },
   "events": [
     {
