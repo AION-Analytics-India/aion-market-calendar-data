@@ -54,8 +54,8 @@ def build(directory: Path, dataset_version: str | None = None) -> dict[str, Any]
         "files": {p.name: sha256(p) for p in files},
         "source": REPO,
         "note": ("Every file must verify against its hash before any is adopted. "
-                 "A partial adoption is how a 105-byte delta overwrote a 117 KB "
-                 "taxonomy on 2026-06-26."),
+                 "A partial adoption is how a 105-byte delta overwrote a larger "
+                 "data file on 2026-06-26."),
     }
 
 

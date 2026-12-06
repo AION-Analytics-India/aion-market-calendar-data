@@ -50,7 +50,7 @@ staging directory, verifies **every** hash, and only then swaps the files into
 place atomically. A single mismatch means nothing is adopted.
 
 This is not ceremony. On 2026-06-26 a refresh without hash verification wrote a
-105-byte delta over a 117 KB taxonomy file and wiped a production sector engine.
+105-byte delta over a larger data file and overwrote it.
 The guard added at the time checked a size floor and some required keys, which
 stops that exact payload and nothing else. A hash stops all of them.
 

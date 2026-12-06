@@ -34,7 +34,7 @@
     },
     "files": {
       "type": "object",
-      "description": "Filename to SHA-256 of its bytes. EVERY file must verify before ANY is adopted. This is the guard whose absence caused the 2026-06-26 incident, when a 105-byte delta overwrote a 117 KB taxonomy.",
+      "description": "Filename to SHA-256 of its bytes. EVERY file must verify before ANY is adopted. This is the guard whose absence caused the 2026-06-26 incident, when a 105-byte delta overwrote a larger data file.",
       "additionalProperties": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
       "minProperties": 1
     },
