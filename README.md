@@ -100,7 +100,7 @@ network access entirely.
 
 ---
 
-MIT licensed. [AION Analytics (India)](https://github.com/AION-Analytics-India).
+MIT licensed; see [LICENSE](LICENSE). [AION Analytics (India)](https://github.com/AION-Analytics-India).
 
 ## Website, maintainer and security contact
 
