@@ -66,14 +66,10 @@
         "morning_session": "open",
         "evening_session": "closed",
         "verified_on": "2026-12-26",
-        "verification": "exchange_document_read"
+        "verification": "exchange_document_read",
+        "correction_note": "26 Dec 2026: the 08:45 to 08:59 segment was removed. It is MCX's order-cancellation session, copied by mistake; NSE/COM/78146 gives the NSE commodity morning session as 9 AM to 5 PM and normal NSE commodity days have no such segment."
       },
       "session_override": [
-        {
-          "market": "NSE_COMMODITY_DERIVATIVES",
-          "open": "08:45:00",
-          "close": "08:59:00"
-        },
         {
           "market": "NSE_COMMODITY_DERIVATIVES",
           "open": "09:00:00",
@@ -3578,6 +3574,10 @@
     {
       "at": "2026-12-26",
       "change": "Reconciled the same day against every 2027 circular read directly (NSE, NSE Clearing, BSE, MCX): no date or session changed. BSE equity now has its own events from BSE notice 20261222-8 instead of a copy of NSE; every event names its own circular; Muhurat 2027-10-29 added as an announcement without a session; weekend holidays and a source register added."
+    },
+    {
+      "at": "2026-12-26",
+      "change": "NSE_COMMODITY_HOLIDAY_20270101: removed the 08:45-08:59 segment copied from MCX (NSE/COM/78146: morning session 09:00-17:00). Change request CR_20261226_06. MCX unchanged."
     }
   ]
 }

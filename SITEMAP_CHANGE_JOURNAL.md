@@ -9,3 +9,5 @@
 2026-12-26 (later): in/holidays_2027.json reconciled against every 2027 circular (dataset 2026.12.26.2). No date or session changed; BSE equity events, Muhurat announcement events, weekend_holidays and source_register added. No new code, feed or consumer.
 
 2026-12-26 (2026 correction, owner-authorised exception to the 2026 freeze): in/holidays_2026.json gains MCX_SPECIAL_20260115 (MCX morning closed, evening open, MCX/TRD/017/2026); the 16 MCX holiday records cite MCX/TRD/636/2025 (commit bd90eb2, source text only). Dataset 2026.12.26.4. No other event, file or consumer change.
+
+2026-12-26 (CR_20261226_06): in/holidays_2027.json, NSE_COMMODITY_HOLIDAY_20270101 loses the 08:45-08:59 segment copied from MCX (NSE/COM/78146: morning session 09:00-17:00); dataset 2026.12.26.5. 2026 unchanged (1 Jan 2026 is past; the 2026 freeze exception covered only MCX 15 Jan). No code or consumer change.
