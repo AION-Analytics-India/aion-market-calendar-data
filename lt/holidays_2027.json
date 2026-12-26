@@ -1,97 +1,69 @@
 {
+  "changes": [
+    {
+      "at": "2026-12-26",
+      "change": "Replaced the September 2026 draft with Nasdaq Baltic's published 2027 trading holidays, per venue (31 closures: XRIS 10, XTAL 10, XVIL 11). Riga and Tallinn no longer carry Lithuanian holidays; 31 December is a full closure on all three venues (the draft had a 12:30 early close); weekend dates removed from the venue lists. Public holidays unchanged (Lithuanian Labour Code rule)."
+    }
+  ],
   "exchange_holidays": [
     "2027-01-01",
     "2027-02-16",
     "2027-03-11",
     "2027-03-26",
-    "2027-03-28",
     "2027-03-29",
-    "2027-05-01",
-    "2027-05-02",
-    "2027-06-06",
+    "2027-05-06",
     "2027-06-24",
     "2027-07-06",
-    "2027-08-15",
     "2027-11-01",
-    "2027-11-02",
     "2027-12-24",
-    "2027-12-25",
-    "2027-12-26"
+    "2027-12-31"
   ],
   "exchange_holidays_by_venue": {
     "XRIS": [
       "2027-01-01",
-      "2027-02-16",
-      "2027-03-11",
       "2027-03-26",
-      "2027-03-28",
       "2027-03-29",
-      "2027-05-01",
-      "2027-05-02",
-      "2027-06-06",
+      "2027-05-04",
+      "2027-05-06",
+      "2027-06-23",
       "2027-06-24",
-      "2027-07-06",
-      "2027-08-15",
-      "2027-11-01",
-      "2027-11-02",
+      "2027-11-18",
       "2027-12-24",
-      "2027-12-25",
-      "2027-12-26"
+      "2027-12-31"
     ],
     "XTAL": [
       "2027-01-01",
-      "2027-02-16",
-      "2027-03-11",
+      "2027-02-24",
       "2027-03-26",
-      "2027-03-28",
       "2027-03-29",
-      "2027-05-01",
-      "2027-05-02",
-      "2027-06-06",
+      "2027-05-06",
+      "2027-06-23",
       "2027-06-24",
-      "2027-07-06",
-      "2027-08-15",
-      "2027-11-01",
-      "2027-11-02",
+      "2027-08-20",
       "2027-12-24",
-      "2027-12-25",
-      "2027-12-26"
+      "2027-12-31"
     ],
     "XVIL": [
       "2027-01-01",
       "2027-02-16",
       "2027-03-11",
       "2027-03-26",
-      "2027-03-28",
       "2027-03-29",
-      "2027-05-01",
-      "2027-05-02",
-      "2027-06-06",
+      "2027-05-06",
       "2027-06-24",
       "2027-07-06",
-      "2027-08-15",
       "2027-11-01",
-      "2027-11-02",
       "2027-12-24",
-      "2027-12-25",
-      "2027-12-26"
+      "2027-12-31"
     ]
   },
-  "half_days": {
-    "2027-12-31": "12:30"
-  },
+  "half_days": {},
   "half_days_by_venue": {
-    "XRIS": {
-      "2027-12-31": "12:30"
-    },
-    "XTAL": {
-      "2027-12-31": "12:30"
-    },
-    "XVIL": {
-      "2027-12-31": "12:30"
-    }
+    "XRIS": {},
+    "XTAL": {},
+    "XVIL": {}
   },
-  "notes": "Good Friday closes Nasdaq Baltic but is NOT a Lithuanian public holiday -- the case that makes these two lists different. Christmas Eve IS a Lithuanian statutory holiday, so it is a full closure rather than a half-day. New Year's Eve is a working day with an early close. Confirm against Nasdaq Baltic before settling money on any of it.",
+  "notes": "Per-venue trading holidays from Nasdaq Baltic's trading-holiday table for 2027 (category Trading holiday, exchanges Tallinn, Riga, Vilnius), read 2026-12-26; review record ingest/sources/nasdaq_baltic_2027.json. 31 December 2027 is a full closure on all three venues. Good Friday and Easter Monday close all three venues. The 2027 table does not list 2 November 2027 (All Souls' Day, a Lithuanian public holiday, a Tuesday) for Vilnius, although Vilnius closed on 2 November 2026; recheck the Nasdaq table before that date. The top-level exchange_holidays equal the Vilnius list. public_holidays are the Lithuanian statutory holidays (Labour Code).",
   "public_holidays": [
     "2027-01-01",
     "2027-02-16",
@@ -110,7 +82,11 @@
     "2027-12-25",
     "2027-12-26"
   ],
+  "sources": {
+    "nasdaq_baltic_trading_holidays_2027": "https://www.nasdaqbaltic.com/statistics/en/calendar?holidays=1&filter=1&from=2027-01-01&to=2027-12-31&category=3&exchanges[]=XTAL&exchanges[]=XRIS&exchanges[]=XVSE (read 2026-12-26; page sha256 15fb64b87b09b2e29f88aed7a1d491d4236dac8bc116e088085c69be49c15a58)",
+    "lithuanian_public_holidays": "Lithuanian Labour Code, article 123 (public holidays); computed by the package's holiday rule and listed here for cross-checking"
+  },
   "timezone": "Europe/Vilnius",
-  "verified_on": "2026-09-12",
+  "verified_on": "2026-12-26",
   "year": 2027
 }

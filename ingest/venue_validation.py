@@ -7,6 +7,7 @@ from pathlib import Path
 BALTIC = {"XVIL", "XRIS", "XTAL"}
 SOURCE = "https://www.nasdaqbaltic.com/statistics/en/calendar?holidays=1"
 REVIEW = Path(__file__).with_name("sources") / "nasdaq_baltic_2026.json"
+REVIEWS = {2026: (REVIEW, 39), 2027: (Path(__file__).with_name("sources") / "nasdaq_baltic_2027.json", 31)}
 
 
 def unique_keys(pairs):
@@ -59,13 +60,16 @@ def validate(payload, expected_year=None, review_path=REVIEW):
             closures = dates(overrides[mic]) if mic in overrides else global_ex
             early = halves(partials[mic]) if mic in partials else global_half
             require(not closures & early, f"full-day/half-day contradiction for {mic}")
-        if year == 2026:
-            review = json.loads(review_path.read_bytes(), object_pairs_hook=unique_keys)
+        if year in REVIEWS:
+            path, expected_rows = REVIEWS[year]
+            if year == 2026:
+                path = review_path
+            review = json.loads(path.read_bytes(), object_pairs_hook=unique_keys)
             require(review["url"] == SOURCE and re.fullmatch(r"[a-f0-9]{64}", review["sha256"]),
                     "invalid reviewed Nasdaq source")
             require(datetime.fromisoformat(review["at"]).utcoffset() is not None, "undated source receipt")
             rows = [(day(d), m) for d, m in review["rows"]]
-            require(len(rows) == len(set(rows)) == 39 and {m for _, m in rows} == BALTIC,
+            require(len(rows) == len(set(rows)) == expected_rows and {m for _, m in rows} == BALTIC,
                     "incomplete or duplicate reviewed records")
             for mic in sorted(BALTIC):
                 require(mic in overrides and mic in partials, f"missing explicit mapping for {mic}")
