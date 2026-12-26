@@ -1,10 +1,10 @@
 {
   "timezone": "Asia/Kolkata",
-  "version": "2026.12.26.1",
+  "version": "2026.12.26.2",
   "range": {
     "start": "2027-01-01",
     "end": "2027-12-31",
-    "note": "The 2027 exchange holiday lists cover the whole calendar year, so a 2027 date with no holiday record is a trading day (weekends excepted). Built on 2026-12-26 from NSE/CMTR/78111 and MCX/TRD/719/2026 (both dated 2026-12-22) and the NSE holiday master for 2027 (all segments). Only weekday holidays are events. Not included: Muhurat trading timings for 2027-10-29 (not yet notified), and any 2027 FOMC, RBI policy or Budget dates."
+    "note": "The 2027 exchange holiday lists cover the whole calendar year, so a 2027 date with no holiday record is a trading day (weekends excepted). Built on 2026-12-26 from the 2027 holiday circulars of NSE, NSE Clearing, BSE and MCX (22 and 23 December 2026), read directly from the exchanges. Only weekday holidays are events; weekend holidays are listed in weekend_holidays for reference. Not included: Muhurat timings for 2027-10-29 (not yet notified), and 2027 FOMC, RBI policy or Union Budget dates."
   },
   "events": [
     {
@@ -19,15 +19,17 @@
       "end": "2027-01-01T23:59:59+05:30",
       "policy": {
         "action": "NO_NEW_TRADES",
-        "reason": "New Year Day holiday - market closed"
+        "reason": "New Year Day holiday - evening session closed"
       },
       "metadata": {
         "exchange": "MCX",
         "segment": "MCX",
-        "source": "https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-719-2026.pdf",
+        "source": "https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-719-2026.pdf (MCX/TRD/719/2026 dated 2026-12-22)",
         "holiday_name": "New Year Day",
         "morning_session": "open",
-        "evening_session": "closed"
+        "evening_session": "closed",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       },
       "session_override": [
         {
@@ -54,15 +56,17 @@
       "end": "2027-01-01T23:59:59+05:30",
       "policy": {
         "action": "NO_NEW_TRADES",
-        "reason": "New year holiday - market closed"
+        "reason": "New year holiday - evening session closed"
       },
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_COMMODITY_DERIVATIVES",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
+        "source": "https://nsearchives.nseindia.com/content/circulars/COM78146.pdf (NSE/COM/78146 dated 2026-12-23)",
         "holiday_name": "New year",
         "morning_session": "open",
-        "evening_session": "closed"
+        "evening_session": "closed",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       },
       "session_override": [
         {
@@ -76,6 +80,29 @@
           "close": "17:00:00"
         }
       ]
+    },
+    {
+      "id": "BSE_EQUITY_HOLIDAY_20270126",
+      "name": "Bse Equity Holiday: Republic Day",
+      "category": "EXCHANGE_HOLIDAY",
+      "impact": "EXTREME",
+      "applies_to": [
+        "BSE_EQUITY"
+      ],
+      "start": "2027-01-26T00:00:00+05:30",
+      "end": "2027-01-26T23:59:59+05:30",
+      "policy": {
+        "action": "NO_NEW_TRADES",
+        "reason": "Republic Day holiday - market closed"
+      },
+      "metadata": {
+        "exchange": "BSE",
+        "segment": "BSE_EQUITY",
+        "source": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261222-8/20261222-8.pdf (BSE 20261222-8 dated 2026-12-22)",
+        "holiday_name": "Republic Day",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
+      }
     },
     {
       "id": "MCX_HOLIDAY_20270126",
@@ -94,8 +121,10 @@
       "metadata": {
         "exchange": "MCX",
         "segment": "MCX",
-        "source": "https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-719-2026.pdf",
-        "holiday_name": "Republic Day"
+        "source": "https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-719-2026.pdf (MCX/TRD/719/2026 dated 2026-12-22)",
+        "holiday_name": "Republic Day",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       }
     },
     {
@@ -115,8 +144,10 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_CORPORATE_BONDS",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
-        "holiday_name": "Republic Day"
+        "source": "https://www.nseindia.com/api/holiday-master?type=trading&year=2027 (NSE holiday master, CBM list, read 2026-12-26)",
+        "holiday_name": "Republic Day",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_holiday_master_read"
       }
     },
     {
@@ -136,8 +167,10 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_COMMODITY_DERIVATIVES",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
-        "holiday_name": "Republic Day"
+        "source": "https://nsearchives.nseindia.com/content/circulars/COM78146.pdf (NSE/COM/78146 dated 2026-12-23)",
+        "holiday_name": "Republic Day",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       }
     },
     {
@@ -157,8 +190,10 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_CURRENCY_DERIVATIVES",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
-        "holiday_name": "Republic Day"
+        "source": "https://nsearchives.nseindia.com/content/circulars/CD78114.pdf (NSE/CD/78114 dated 2026-12-22)",
+        "holiday_name": "Republic Day",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       }
     },
     {
@@ -167,8 +202,7 @@
       "category": "EXCHANGE_HOLIDAY",
       "impact": "EXTREME",
       "applies_to": [
-        "NSE_EQUITY",
-        "BSE_EQUITY"
+        "NSE_EQUITY"
       ],
       "start": "2027-01-26T00:00:00+05:30",
       "end": "2027-01-26T23:59:59+05:30",
@@ -179,10 +213,10 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_EQUITY",
-        "source": "https://nsearchives.nseindia.com/content/circulars/CMTR78111.pdf",
+        "source": "https://nsearchives.nseindia.com/content/circulars/CMTR78111.pdf (NSE/CMTR/78111 dated 2026-12-22)",
         "holiday_name": "Republic Day",
-        "bse_mirrored_from_nse": true,
-        "bse_provenance_note": "Date mirrored from the NSE equity trading-holiday list (NSE/CMTR/78111). BSE's own notice for 2027, reported as issued on 2026-12-22, was not read here. Verify against the BSE notice before settlement use."
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       }
     },
     {
@@ -202,8 +236,10 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_EQUITY_DERIVATIVES",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
-        "holiday_name": "Republic Day"
+        "source": "https://nsearchives.nseindia.com/content/circulars/FAOP78112.pdf (NSE/FAOP/78112 dated 2026-12-22)",
+        "holiday_name": "Republic Day",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       }
     },
     {
@@ -223,8 +259,10 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_INTEREST_RATE_DERIVATIVES",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
-        "holiday_name": "Republic Day"
+        "source": "https://www.nseindia.com/api/holiday-master?type=trading&year=2027 (NSE holiday master, IRD list, read 2026-12-26)",
+        "holiday_name": "Republic Day",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_holiday_master_read"
       }
     },
     {
@@ -244,8 +282,10 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_CORPORATE_BONDS",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
-        "holiday_name": "Chatrapati Shivaji Maharaj Jayanti"
+        "source": "https://www.nseindia.com/api/holiday-master?type=trading&year=2027 (NSE holiday master, CBM list, read 2026-12-26)",
+        "holiday_name": "Chatrapati Shivaji Maharaj Jayanti",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_holiday_master_read"
       }
     },
     {
@@ -265,8 +305,10 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_CURRENCY_DERIVATIVES",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
-        "holiday_name": "Chatrapati Shivaji Maharaj Jayanti"
+        "source": "https://nsearchives.nseindia.com/content/circulars/CD78114.pdf (NSE/CD/78114 dated 2026-12-22)",
+        "holiday_name": "Chatrapati Shivaji Maharaj Jayanti",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       }
     },
     {
@@ -286,8 +328,33 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_INTEREST_RATE_DERIVATIVES",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
-        "holiday_name": "Chatrapati Shivaji Maharaj Jayanti"
+        "source": "https://www.nseindia.com/api/holiday-master?type=trading&year=2027 (NSE holiday master, IRD list, read 2026-12-26)",
+        "holiday_name": "Chatrapati Shivaji Maharaj Jayanti",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_holiday_master_read"
+      }
+    },
+    {
+      "id": "BSE_EQUITY_HOLIDAY_20270310",
+      "name": "Bse Equity Holiday: Ramzan Id (Id-Ul-Fitr)",
+      "category": "EXCHANGE_HOLIDAY",
+      "impact": "EXTREME",
+      "applies_to": [
+        "BSE_EQUITY"
+      ],
+      "start": "2027-03-10T00:00:00+05:30",
+      "end": "2027-03-10T23:59:59+05:30",
+      "policy": {
+        "action": "NO_NEW_TRADES",
+        "reason": "Ramzan Id (Id-Ul-Fitr) holiday - market closed"
+      },
+      "metadata": {
+        "exchange": "BSE",
+        "segment": "BSE_EQUITY",
+        "source": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261222-8/20261222-8.pdf (BSE 20261222-8 dated 2026-12-22)",
+        "holiday_name": "Ramzan Id (Id-Ul-Fitr)",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       }
     },
     {
@@ -310,9 +377,11 @@
       "metadata": {
         "exchange": "MCX",
         "segment": "MCX",
-        "source": "https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-719-2026.pdf",
+        "source": "https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-719-2026.pdf (MCX/TRD/719/2026 dated 2026-12-22)",
         "holiday_name": "Id-Ul-Fitr (Ramadan Eid)",
-        "session_status": "evening_only"
+        "session_status": "evening_only",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       },
       "session_override": [
         {
@@ -339,8 +408,10 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_CORPORATE_BONDS",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
-        "holiday_name": "Id-Ul-Fitr (Ramadan Eid)"
+        "source": "https://www.nseindia.com/api/holiday-master?type=trading&year=2027 (NSE holiday master, CBM list, read 2026-12-26)",
+        "holiday_name": "Id-Ul-Fitr (Ramadan Eid)",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_holiday_master_read"
       }
     },
     {
@@ -376,10 +447,12 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_COMMODITY_DERIVATIVES",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
+        "source": "https://nsearchives.nseindia.com/content/circulars/COM78146.pdf (NSE/COM/78146 dated 2026-12-23)",
         "holiday_name": "Id-Ul-Fitr (Ramadan Eid)",
         "morning_session": "closed",
-        "evening_session": "open"
+        "evening_session": "open",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       }
     },
     {
@@ -399,8 +472,10 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_CURRENCY_DERIVATIVES",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
-        "holiday_name": "Id-Ul-Fitr (Ramadan Eid)"
+        "source": "https://nsearchives.nseindia.com/content/circulars/CD78114.pdf (NSE/CD/78114 dated 2026-12-22)",
+        "holiday_name": "Id-Ul-Fitr (Ramadan Eid)",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       }
     },
     {
@@ -409,8 +484,7 @@
       "category": "EXCHANGE_HOLIDAY",
       "impact": "EXTREME",
       "applies_to": [
-        "NSE_EQUITY",
-        "BSE_EQUITY"
+        "NSE_EQUITY"
       ],
       "start": "2027-03-10T00:00:00+05:30",
       "end": "2027-03-10T23:59:59+05:30",
@@ -421,10 +495,10 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_EQUITY",
-        "source": "https://nsearchives.nseindia.com/content/circulars/CMTR78111.pdf",
+        "source": "https://nsearchives.nseindia.com/content/circulars/CMTR78111.pdf (NSE/CMTR/78111 dated 2026-12-22)",
         "holiday_name": "Id-Ul-Fitr (Ramadan Eid)",
-        "bse_mirrored_from_nse": true,
-        "bse_provenance_note": "Date mirrored from the NSE equity trading-holiday list (NSE/CMTR/78111). BSE's own notice for 2027, reported as issued on 2026-12-22, was not read here. Verify against the BSE notice before settlement use."
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       }
     },
     {
@@ -444,8 +518,10 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_EQUITY_DERIVATIVES",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
-        "holiday_name": "Id-Ul-Fitr (Ramadan Eid)"
+        "source": "https://nsearchives.nseindia.com/content/circulars/FAOP78112.pdf (NSE/FAOP/78112 dated 2026-12-22)",
+        "holiday_name": "Id-Ul-Fitr (Ramadan Eid)",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       }
     },
     {
@@ -465,8 +541,33 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_INTEREST_RATE_DERIVATIVES",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
-        "holiday_name": "Id-Ul-Fitr (Ramadan Eid)"
+        "source": "https://www.nseindia.com/api/holiday-master?type=trading&year=2027 (NSE holiday master, IRD list, read 2026-12-26)",
+        "holiday_name": "Id-Ul-Fitr (Ramadan Eid)",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_holiday_master_read"
+      }
+    },
+    {
+      "id": "BSE_EQUITY_HOLIDAY_20270322",
+      "name": "Bse Equity Holiday: Holi",
+      "category": "EXCHANGE_HOLIDAY",
+      "impact": "EXTREME",
+      "applies_to": [
+        "BSE_EQUITY"
+      ],
+      "start": "2027-03-22T00:00:00+05:30",
+      "end": "2027-03-22T23:59:59+05:30",
+      "policy": {
+        "action": "NO_NEW_TRADES",
+        "reason": "Holi holiday - market closed"
+      },
+      "metadata": {
+        "exchange": "BSE",
+        "segment": "BSE_EQUITY",
+        "source": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261222-8/20261222-8.pdf (BSE 20261222-8 dated 2026-12-22)",
+        "holiday_name": "Holi",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       }
     },
     {
@@ -489,9 +590,11 @@
       "metadata": {
         "exchange": "MCX",
         "segment": "MCX",
-        "source": "https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-719-2026.pdf",
+        "source": "https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-719-2026.pdf (MCX/TRD/719/2026 dated 2026-12-22)",
         "holiday_name": "Holi (2nd day)",
-        "session_status": "evening_only"
+        "session_status": "evening_only",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       },
       "session_override": [
         {
@@ -518,8 +621,10 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_CORPORATE_BONDS",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
-        "holiday_name": "Holi"
+        "source": "https://www.nseindia.com/api/holiday-master?type=trading&year=2027 (NSE holiday master, CBM list, read 2026-12-26)",
+        "holiday_name": "Holi",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_holiday_master_read"
       }
     },
     {
@@ -555,10 +660,12 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_COMMODITY_DERIVATIVES",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
+        "source": "https://nsearchives.nseindia.com/content/circulars/COM78146.pdf (NSE/COM/78146 dated 2026-12-23)",
         "holiday_name": "Holi",
         "morning_session": "closed",
-        "evening_session": "open"
+        "evening_session": "open",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       }
     },
     {
@@ -578,8 +685,10 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_CURRENCY_DERIVATIVES",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
-        "holiday_name": "Holi"
+        "source": "https://nsearchives.nseindia.com/content/circulars/CD78114.pdf (NSE/CD/78114 dated 2026-12-22)",
+        "holiday_name": "Holi",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       }
     },
     {
@@ -588,8 +697,7 @@
       "category": "EXCHANGE_HOLIDAY",
       "impact": "EXTREME",
       "applies_to": [
-        "NSE_EQUITY",
-        "BSE_EQUITY"
+        "NSE_EQUITY"
       ],
       "start": "2027-03-22T00:00:00+05:30",
       "end": "2027-03-22T23:59:59+05:30",
@@ -600,10 +708,10 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_EQUITY",
-        "source": "https://nsearchives.nseindia.com/content/circulars/CMTR78111.pdf",
+        "source": "https://nsearchives.nseindia.com/content/circulars/CMTR78111.pdf (NSE/CMTR/78111 dated 2026-12-22)",
         "holiday_name": "Holi",
-        "bse_mirrored_from_nse": true,
-        "bse_provenance_note": "Date mirrored from the NSE equity trading-holiday list (NSE/CMTR/78111). BSE's own notice for 2027, reported as issued on 2026-12-22, was not read here. Verify against the BSE notice before settlement use."
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       }
     },
     {
@@ -623,8 +731,10 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_EQUITY_DERIVATIVES",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
-        "holiday_name": "Holi"
+        "source": "https://nsearchives.nseindia.com/content/circulars/FAOP78112.pdf (NSE/FAOP/78112 dated 2026-12-22)",
+        "holiday_name": "Holi",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       }
     },
     {
@@ -644,8 +754,33 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_INTEREST_RATE_DERIVATIVES",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
-        "holiday_name": "Holi"
+        "source": "https://www.nseindia.com/api/holiday-master?type=trading&year=2027 (NSE holiday master, IRD list, read 2026-12-26)",
+        "holiday_name": "Holi",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_holiday_master_read"
+      }
+    },
+    {
+      "id": "BSE_EQUITY_HOLIDAY_20270326",
+      "name": "Bse Equity Holiday: Good Friday",
+      "category": "EXCHANGE_HOLIDAY",
+      "impact": "EXTREME",
+      "applies_to": [
+        "BSE_EQUITY"
+      ],
+      "start": "2027-03-26T00:00:00+05:30",
+      "end": "2027-03-26T23:59:59+05:30",
+      "policy": {
+        "action": "NO_NEW_TRADES",
+        "reason": "Good Friday holiday - market closed"
+      },
+      "metadata": {
+        "exchange": "BSE",
+        "segment": "BSE_EQUITY",
+        "source": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261222-8/20261222-8.pdf (BSE 20261222-8 dated 2026-12-22)",
+        "holiday_name": "Good Friday",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       }
     },
     {
@@ -665,8 +800,10 @@
       "metadata": {
         "exchange": "MCX",
         "segment": "MCX",
-        "source": "https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-719-2026.pdf",
-        "holiday_name": "Good Friday"
+        "source": "https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-719-2026.pdf (MCX/TRD/719/2026 dated 2026-12-22)",
+        "holiday_name": "Good Friday",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       }
     },
     {
@@ -686,8 +823,10 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_CORPORATE_BONDS",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
-        "holiday_name": "Good Friday"
+        "source": "https://www.nseindia.com/api/holiday-master?type=trading&year=2027 (NSE holiday master, CBM list, read 2026-12-26)",
+        "holiday_name": "Good Friday",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_holiday_master_read"
       }
     },
     {
@@ -707,8 +846,10 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_COMMODITY_DERIVATIVES",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
-        "holiday_name": "Good Friday"
+        "source": "https://nsearchives.nseindia.com/content/circulars/COM78146.pdf (NSE/COM/78146 dated 2026-12-23)",
+        "holiday_name": "Good Friday",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       }
     },
     {
@@ -728,8 +869,10 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_CURRENCY_DERIVATIVES",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
-        "holiday_name": "Good Friday"
+        "source": "https://nsearchives.nseindia.com/content/circulars/CD78114.pdf (NSE/CD/78114 dated 2026-12-22)",
+        "holiday_name": "Good Friday",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       }
     },
     {
@@ -738,8 +881,7 @@
       "category": "EXCHANGE_HOLIDAY",
       "impact": "EXTREME",
       "applies_to": [
-        "NSE_EQUITY",
-        "BSE_EQUITY"
+        "NSE_EQUITY"
       ],
       "start": "2027-03-26T00:00:00+05:30",
       "end": "2027-03-26T23:59:59+05:30",
@@ -750,10 +892,10 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_EQUITY",
-        "source": "https://nsearchives.nseindia.com/content/circulars/CMTR78111.pdf",
+        "source": "https://nsearchives.nseindia.com/content/circulars/CMTR78111.pdf (NSE/CMTR/78111 dated 2026-12-22)",
         "holiday_name": "Good Friday",
-        "bse_mirrored_from_nse": true,
-        "bse_provenance_note": "Date mirrored from the NSE equity trading-holiday list (NSE/CMTR/78111). BSE's own notice for 2027, reported as issued on 2026-12-22, was not read here. Verify against the BSE notice before settlement use."
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       }
     },
     {
@@ -773,8 +915,10 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_EQUITY_DERIVATIVES",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
-        "holiday_name": "Good Friday"
+        "source": "https://nsearchives.nseindia.com/content/circulars/FAOP78112.pdf (NSE/FAOP/78112 dated 2026-12-22)",
+        "holiday_name": "Good Friday",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       }
     },
     {
@@ -794,8 +938,10 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_INTEREST_RATE_DERIVATIVES",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
-        "holiday_name": "Good Friday"
+        "source": "https://www.nseindia.com/api/holiday-master?type=trading&year=2027 (NSE holiday master, IRD list, read 2026-12-26)",
+        "holiday_name": "Good Friday",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_holiday_master_read"
       }
     },
     {
@@ -815,8 +961,10 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_CORPORATE_BONDS",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
-        "holiday_name": "Annual Bank Closing"
+        "source": "https://www.nseindia.com/api/holiday-master?type=trading&year=2027 (NSE holiday master, CBM list, read 2026-12-26)",
+        "holiday_name": "Annual Bank Closing",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_holiday_master_read"
       }
     },
     {
@@ -836,8 +984,10 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_CURRENCY_DERIVATIVES",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
-        "holiday_name": "Annual Bank Closing"
+        "source": "https://nsearchives.nseindia.com/content/circulars/CD78114.pdf (NSE/CD/78114 dated 2026-12-22)",
+        "holiday_name": "Annual Bank Closing",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       }
     },
     {
@@ -857,8 +1007,10 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_INTEREST_RATE_DERIVATIVES",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
-        "holiday_name": "Annual Bank Closing"
+        "source": "https://www.nseindia.com/api/holiday-master?type=trading&year=2027 (NSE holiday master, IRD list, read 2026-12-26)",
+        "holiday_name": "Annual Bank Closing",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_holiday_master_read"
       }
     },
     {
@@ -878,8 +1030,10 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_CORPORATE_BONDS",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
-        "holiday_name": "Gudi Padwa"
+        "source": "https://www.nseindia.com/api/holiday-master?type=trading&year=2027 (NSE holiday master, CBM list, read 2026-12-26)",
+        "holiday_name": "Gudi Padwa",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_holiday_master_read"
       }
     },
     {
@@ -899,8 +1053,10 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_CURRENCY_DERIVATIVES",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
-        "holiday_name": "Gudi Padwa"
+        "source": "https://nsearchives.nseindia.com/content/circulars/CD78114.pdf (NSE/CD/78114 dated 2026-12-22)",
+        "holiday_name": "Gudi Padwa",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       }
     },
     {
@@ -920,8 +1076,33 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_INTEREST_RATE_DERIVATIVES",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
-        "holiday_name": "Gudi Padwa"
+        "source": "https://www.nseindia.com/api/holiday-master?type=trading&year=2027 (NSE holiday master, IRD list, read 2026-12-26)",
+        "holiday_name": "Gudi Padwa",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_holiday_master_read"
+      }
+    },
+    {
+      "id": "BSE_EQUITY_HOLIDAY_20270414",
+      "name": "Bse Equity Holiday: Dr. Babasaheb Ambedkar Jayanti",
+      "category": "EXCHANGE_HOLIDAY",
+      "impact": "EXTREME",
+      "applies_to": [
+        "BSE_EQUITY"
+      ],
+      "start": "2027-04-14T00:00:00+05:30",
+      "end": "2027-04-14T23:59:59+05:30",
+      "policy": {
+        "action": "NO_NEW_TRADES",
+        "reason": "Dr. Babasaheb Ambedkar Jayanti holiday - market closed"
+      },
+      "metadata": {
+        "exchange": "BSE",
+        "segment": "BSE_EQUITY",
+        "source": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261222-8/20261222-8.pdf (BSE 20261222-8 dated 2026-12-22)",
+        "holiday_name": "Dr. Babasaheb Ambedkar Jayanti",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       }
     },
     {
@@ -944,9 +1125,11 @@
       "metadata": {
         "exchange": "MCX",
         "segment": "MCX",
-        "source": "https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-719-2026.pdf",
+        "source": "https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-719-2026.pdf (MCX/TRD/719/2026 dated 2026-12-22)",
         "holiday_name": "Dr. Baba Saheb Ambedkar Jayanti",
-        "session_status": "evening_only"
+        "session_status": "evening_only",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       },
       "session_override": [
         {
@@ -973,8 +1156,10 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_CORPORATE_BONDS",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
-        "holiday_name": "Dr. Baba Saheb Ambedkar Jayanti"
+        "source": "https://www.nseindia.com/api/holiday-master?type=trading&year=2027 (NSE holiday master, CBM list, read 2026-12-26)",
+        "holiday_name": "Dr. Baba Saheb Ambedkar Jayanti",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_holiday_master_read"
       }
     },
     {
@@ -1010,10 +1195,12 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_COMMODITY_DERIVATIVES",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
+        "source": "https://nsearchives.nseindia.com/content/circulars/COM78146.pdf (NSE/COM/78146 dated 2026-12-23)",
         "holiday_name": "Dr. Baba Saheb Ambedkar Jayanti",
         "morning_session": "closed",
-        "evening_session": "open"
+        "evening_session": "open",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       }
     },
     {
@@ -1033,8 +1220,10 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_CURRENCY_DERIVATIVES",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
-        "holiday_name": "Dr. Baba Saheb Ambedkar Jayanti"
+        "source": "https://nsearchives.nseindia.com/content/circulars/CD78114.pdf (NSE/CD/78114 dated 2026-12-22)",
+        "holiday_name": "Dr. Baba Saheb Ambedkar Jayanti",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       }
     },
     {
@@ -1043,8 +1232,7 @@
       "category": "EXCHANGE_HOLIDAY",
       "impact": "EXTREME",
       "applies_to": [
-        "NSE_EQUITY",
-        "BSE_EQUITY"
+        "NSE_EQUITY"
       ],
       "start": "2027-04-14T00:00:00+05:30",
       "end": "2027-04-14T23:59:59+05:30",
@@ -1055,10 +1243,10 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_EQUITY",
-        "source": "https://nsearchives.nseindia.com/content/circulars/CMTR78111.pdf",
+        "source": "https://nsearchives.nseindia.com/content/circulars/CMTR78111.pdf (NSE/CMTR/78111 dated 2026-12-22)",
         "holiday_name": "Dr. Baba Saheb Ambedkar Jayanti",
-        "bse_mirrored_from_nse": true,
-        "bse_provenance_note": "Date mirrored from the NSE equity trading-holiday list (NSE/CMTR/78111). BSE's own notice for 2027, reported as issued on 2026-12-22, was not read here. Verify against the BSE notice before settlement use."
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       }
     },
     {
@@ -1078,8 +1266,10 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_EQUITY_DERIVATIVES",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
-        "holiday_name": "Dr. Baba Saheb Ambedkar Jayanti"
+        "source": "https://nsearchives.nseindia.com/content/circulars/FAOP78112.pdf (NSE/FAOP/78112 dated 2026-12-22)",
+        "holiday_name": "Dr. Baba Saheb Ambedkar Jayanti",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       }
     },
     {
@@ -1099,8 +1289,33 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_INTEREST_RATE_DERIVATIVES",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
-        "holiday_name": "Dr. Baba Saheb Ambedkar Jayanti"
+        "source": "https://www.nseindia.com/api/holiday-master?type=trading&year=2027 (NSE holiday master, IRD list, read 2026-12-26)",
+        "holiday_name": "Dr. Baba Saheb Ambedkar Jayanti",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_holiday_master_read"
+      }
+    },
+    {
+      "id": "BSE_EQUITY_HOLIDAY_20270415",
+      "name": "Bse Equity Holiday: Shri Ram Navami",
+      "category": "EXCHANGE_HOLIDAY",
+      "impact": "EXTREME",
+      "applies_to": [
+        "BSE_EQUITY"
+      ],
+      "start": "2027-04-15T00:00:00+05:30",
+      "end": "2027-04-15T23:59:59+05:30",
+      "policy": {
+        "action": "NO_NEW_TRADES",
+        "reason": "Shri Ram Navami holiday - market closed"
+      },
+      "metadata": {
+        "exchange": "BSE",
+        "segment": "BSE_EQUITY",
+        "source": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261222-8/20261222-8.pdf (BSE 20261222-8 dated 2026-12-22)",
+        "holiday_name": "Shri Ram Navami",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       }
     },
     {
@@ -1123,9 +1338,11 @@
       "metadata": {
         "exchange": "MCX",
         "segment": "MCX",
-        "source": "https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-719-2026.pdf",
+        "source": "https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-719-2026.pdf (MCX/TRD/719/2026 dated 2026-12-22)",
         "holiday_name": "Shri Ram Navami",
-        "session_status": "evening_only"
+        "session_status": "evening_only",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       },
       "session_override": [
         {
@@ -1152,8 +1369,10 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_CORPORATE_BONDS",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
-        "holiday_name": "Shri Ram Navami"
+        "source": "https://www.nseindia.com/api/holiday-master?type=trading&year=2027 (NSE holiday master, CBM list, read 2026-12-26)",
+        "holiday_name": "Shri Ram Navami",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_holiday_master_read"
       }
     },
     {
@@ -1189,10 +1408,12 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_COMMODITY_DERIVATIVES",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
+        "source": "https://nsearchives.nseindia.com/content/circulars/COM78146.pdf (NSE/COM/78146 dated 2026-12-23)",
         "holiday_name": "Shri Ram Navami",
         "morning_session": "closed",
-        "evening_session": "open"
+        "evening_session": "open",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       }
     },
     {
@@ -1212,8 +1433,10 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_CURRENCY_DERIVATIVES",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
-        "holiday_name": "Shri Ram Navami"
+        "source": "https://nsearchives.nseindia.com/content/circulars/CD78114.pdf (NSE/CD/78114 dated 2026-12-22)",
+        "holiday_name": "Shri Ram Navami",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       }
     },
     {
@@ -1222,8 +1445,7 @@
       "category": "EXCHANGE_HOLIDAY",
       "impact": "EXTREME",
       "applies_to": [
-        "NSE_EQUITY",
-        "BSE_EQUITY"
+        "NSE_EQUITY"
       ],
       "start": "2027-04-15T00:00:00+05:30",
       "end": "2027-04-15T23:59:59+05:30",
@@ -1234,10 +1456,10 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_EQUITY",
-        "source": "https://nsearchives.nseindia.com/content/circulars/CMTR78111.pdf",
+        "source": "https://nsearchives.nseindia.com/content/circulars/CMTR78111.pdf (NSE/CMTR/78111 dated 2026-12-22)",
         "holiday_name": "Shri Ram Navami",
-        "bse_mirrored_from_nse": true,
-        "bse_provenance_note": "Date mirrored from the NSE equity trading-holiday list (NSE/CMTR/78111). BSE's own notice for 2027, reported as issued on 2026-12-22, was not read here. Verify against the BSE notice before settlement use."
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       }
     },
     {
@@ -1257,8 +1479,10 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_EQUITY_DERIVATIVES",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
-        "holiday_name": "Shri Ram Navami"
+        "source": "https://nsearchives.nseindia.com/content/circulars/FAOP78112.pdf (NSE/FAOP/78112 dated 2026-12-22)",
+        "holiday_name": "Shri Ram Navami",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       }
     },
     {
@@ -1278,8 +1502,33 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_INTEREST_RATE_DERIVATIVES",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
-        "holiday_name": "Shri Ram Navami"
+        "source": "https://www.nseindia.com/api/holiday-master?type=trading&year=2027 (NSE holiday master, IRD list, read 2026-12-26)",
+        "holiday_name": "Shri Ram Navami",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_holiday_master_read"
+      }
+    },
+    {
+      "id": "BSE_EQUITY_HOLIDAY_20270419",
+      "name": "Bse Equity Holiday: Shri Mahavir Jayanti",
+      "category": "EXCHANGE_HOLIDAY",
+      "impact": "EXTREME",
+      "applies_to": [
+        "BSE_EQUITY"
+      ],
+      "start": "2027-04-19T00:00:00+05:30",
+      "end": "2027-04-19T23:59:59+05:30",
+      "policy": {
+        "action": "NO_NEW_TRADES",
+        "reason": "Shri Mahavir Jayanti holiday - market closed"
+      },
+      "metadata": {
+        "exchange": "BSE",
+        "segment": "BSE_EQUITY",
+        "source": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261222-8/20261222-8.pdf (BSE 20261222-8 dated 2026-12-22)",
+        "holiday_name": "Shri Mahavir Jayanti",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       }
     },
     {
@@ -1302,9 +1551,11 @@
       "metadata": {
         "exchange": "MCX",
         "segment": "MCX",
-        "source": "https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-719-2026.pdf",
+        "source": "https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-719-2026.pdf (MCX/TRD/719/2026 dated 2026-12-22)",
         "holiday_name": "Shri Mahavir Jayanti",
-        "session_status": "evening_only"
+        "session_status": "evening_only",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       },
       "session_override": [
         {
@@ -1331,8 +1582,10 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_CORPORATE_BONDS",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
-        "holiday_name": "Shri Mahavir Jayanti"
+        "source": "https://www.nseindia.com/api/holiday-master?type=trading&year=2027 (NSE holiday master, CBM list, read 2026-12-26)",
+        "holiday_name": "Shri Mahavir Jayanti",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_holiday_master_read"
       }
     },
     {
@@ -1368,10 +1621,12 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_COMMODITY_DERIVATIVES",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
+        "source": "https://nsearchives.nseindia.com/content/circulars/COM78146.pdf (NSE/COM/78146 dated 2026-12-23)",
         "holiday_name": "Shri Mahavir Jayanti",
         "morning_session": "closed",
-        "evening_session": "open"
+        "evening_session": "open",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       }
     },
     {
@@ -1391,8 +1646,10 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_CURRENCY_DERIVATIVES",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
-        "holiday_name": "Shri Mahavir Jayanti"
+        "source": "https://nsearchives.nseindia.com/content/circulars/CD78114.pdf (NSE/CD/78114 dated 2026-12-22)",
+        "holiday_name": "Shri Mahavir Jayanti",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       }
     },
     {
@@ -1401,8 +1658,7 @@
       "category": "EXCHANGE_HOLIDAY",
       "impact": "EXTREME",
       "applies_to": [
-        "NSE_EQUITY",
-        "BSE_EQUITY"
+        "NSE_EQUITY"
       ],
       "start": "2027-04-19T00:00:00+05:30",
       "end": "2027-04-19T23:59:59+05:30",
@@ -1413,10 +1669,10 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_EQUITY",
-        "source": "https://nsearchives.nseindia.com/content/circulars/CMTR78111.pdf",
+        "source": "https://nsearchives.nseindia.com/content/circulars/CMTR78111.pdf (NSE/CMTR/78111 dated 2026-12-22)",
         "holiday_name": "Shri Mahavir Jayanti",
-        "bse_mirrored_from_nse": true,
-        "bse_provenance_note": "Date mirrored from the NSE equity trading-holiday list (NSE/CMTR/78111). BSE's own notice for 2027, reported as issued on 2026-12-22, was not read here. Verify against the BSE notice before settlement use."
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       }
     },
     {
@@ -1436,8 +1692,10 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_EQUITY_DERIVATIVES",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
-        "holiday_name": "Shri Mahavir Jayanti"
+        "source": "https://nsearchives.nseindia.com/content/circulars/FAOP78112.pdf (NSE/FAOP/78112 dated 2026-12-22)",
+        "holiday_name": "Shri Mahavir Jayanti",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       }
     },
     {
@@ -1457,8 +1715,33 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_INTEREST_RATE_DERIVATIVES",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
-        "holiday_name": "Shri Mahavir Jayanti"
+        "source": "https://www.nseindia.com/api/holiday-master?type=trading&year=2027 (NSE holiday master, IRD list, read 2026-12-26)",
+        "holiday_name": "Shri Mahavir Jayanti",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_holiday_master_read"
+      }
+    },
+    {
+      "id": "BSE_EQUITY_HOLIDAY_20270517",
+      "name": "Bse Equity Holiday: Bakri Id",
+      "category": "EXCHANGE_HOLIDAY",
+      "impact": "EXTREME",
+      "applies_to": [
+        "BSE_EQUITY"
+      ],
+      "start": "2027-05-17T00:00:00+05:30",
+      "end": "2027-05-17T23:59:59+05:30",
+      "policy": {
+        "action": "NO_NEW_TRADES",
+        "reason": "Bakri Id holiday - market closed"
+      },
+      "metadata": {
+        "exchange": "BSE",
+        "segment": "BSE_EQUITY",
+        "source": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261222-8/20261222-8.pdf (BSE 20261222-8 dated 2026-12-22)",
+        "holiday_name": "Bakri Id",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       }
     },
     {
@@ -1481,9 +1764,11 @@
       "metadata": {
         "exchange": "MCX",
         "segment": "MCX",
-        "source": "https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-719-2026.pdf",
+        "source": "https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-719-2026.pdf (MCX/TRD/719/2026 dated 2026-12-22)",
         "holiday_name": "Bakri Id",
-        "session_status": "evening_only"
+        "session_status": "evening_only",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       },
       "session_override": [
         {
@@ -1510,8 +1795,10 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_CORPORATE_BONDS",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
-        "holiday_name": "Bakri Id"
+        "source": "https://www.nseindia.com/api/holiday-master?type=trading&year=2027 (NSE holiday master, CBM list, read 2026-12-26)",
+        "holiday_name": "Bakri Id",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_holiday_master_read"
       }
     },
     {
@@ -1547,10 +1834,12 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_COMMODITY_DERIVATIVES",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
+        "source": "https://nsearchives.nseindia.com/content/circulars/COM78146.pdf (NSE/COM/78146 dated 2026-12-23)",
         "holiday_name": "Bakri Id",
         "morning_session": "closed",
-        "evening_session": "open"
+        "evening_session": "open",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       }
     },
     {
@@ -1570,8 +1859,10 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_CURRENCY_DERIVATIVES",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
-        "holiday_name": "Bakri Id"
+        "source": "https://nsearchives.nseindia.com/content/circulars/CD78114.pdf (NSE/CD/78114 dated 2026-12-22)",
+        "holiday_name": "Bakri Id",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       }
     },
     {
@@ -1580,8 +1871,7 @@
       "category": "EXCHANGE_HOLIDAY",
       "impact": "EXTREME",
       "applies_to": [
-        "NSE_EQUITY",
-        "BSE_EQUITY"
+        "NSE_EQUITY"
       ],
       "start": "2027-05-17T00:00:00+05:30",
       "end": "2027-05-17T23:59:59+05:30",
@@ -1592,10 +1882,10 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_EQUITY",
-        "source": "https://nsearchives.nseindia.com/content/circulars/CMTR78111.pdf",
+        "source": "https://nsearchives.nseindia.com/content/circulars/CMTR78111.pdf (NSE/CMTR/78111 dated 2026-12-22)",
         "holiday_name": "Bakri Id",
-        "bse_mirrored_from_nse": true,
-        "bse_provenance_note": "Date mirrored from the NSE equity trading-holiday list (NSE/CMTR/78111). BSE's own notice for 2027, reported as issued on 2026-12-22, was not read here. Verify against the BSE notice before settlement use."
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       }
     },
     {
@@ -1615,8 +1905,10 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_EQUITY_DERIVATIVES",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
-        "holiday_name": "Bakri Id"
+        "source": "https://nsearchives.nseindia.com/content/circulars/FAOP78112.pdf (NSE/FAOP/78112 dated 2026-12-22)",
+        "holiday_name": "Bakri Id",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       }
     },
     {
@@ -1636,8 +1928,10 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_INTEREST_RATE_DERIVATIVES",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
-        "holiday_name": "Bakri Id"
+        "source": "https://www.nseindia.com/api/holiday-master?type=trading&year=2027 (NSE holiday master, IRD list, read 2026-12-26)",
+        "holiday_name": "Bakri Id",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_holiday_master_read"
       }
     },
     {
@@ -1657,8 +1951,10 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_CORPORATE_BONDS",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
-        "holiday_name": "Buddha Pournima"
+        "source": "https://www.nseindia.com/api/holiday-master?type=trading&year=2027 (NSE holiday master, CBM list, read 2026-12-26)",
+        "holiday_name": "Buddha Pournima",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_holiday_master_read"
       }
     },
     {
@@ -1678,8 +1974,10 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_CURRENCY_DERIVATIVES",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
-        "holiday_name": "Buddha Pournima"
+        "source": "https://nsearchives.nseindia.com/content/circulars/CD78114.pdf (NSE/CD/78114 dated 2026-12-22)",
+        "holiday_name": "Buddha Pournima",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       }
     },
     {
@@ -1699,8 +1997,33 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_INTEREST_RATE_DERIVATIVES",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
-        "holiday_name": "Buddha Pournima"
+        "source": "https://www.nseindia.com/api/holiday-master?type=trading&year=2027 (NSE holiday master, IRD list, read 2026-12-26)",
+        "holiday_name": "Buddha Pournima",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_holiday_master_read"
+      }
+    },
+    {
+      "id": "BSE_EQUITY_HOLIDAY_20270616",
+      "name": "Bse Equity Holiday: Muharram",
+      "category": "EXCHANGE_HOLIDAY",
+      "impact": "EXTREME",
+      "applies_to": [
+        "BSE_EQUITY"
+      ],
+      "start": "2027-06-16T00:00:00+05:30",
+      "end": "2027-06-16T23:59:59+05:30",
+      "policy": {
+        "action": "NO_NEW_TRADES",
+        "reason": "Muharram holiday - market closed"
+      },
+      "metadata": {
+        "exchange": "BSE",
+        "segment": "BSE_EQUITY",
+        "source": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261222-8/20261222-8.pdf (BSE 20261222-8 dated 2026-12-22)",
+        "holiday_name": "Muharram",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       }
     },
     {
@@ -1723,9 +2046,11 @@
       "metadata": {
         "exchange": "MCX",
         "segment": "MCX",
-        "source": "https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-719-2026.pdf",
+        "source": "https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-719-2026.pdf (MCX/TRD/719/2026 dated 2026-12-22)",
         "holiday_name": "Muharram",
-        "session_status": "evening_only"
+        "session_status": "evening_only",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       },
       "session_override": [
         {
@@ -1752,8 +2077,10 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_CORPORATE_BONDS",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
-        "holiday_name": "Muharram"
+        "source": "https://www.nseindia.com/api/holiday-master?type=trading&year=2027 (NSE holiday master, CBM list, read 2026-12-26)",
+        "holiday_name": "Muharram",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_holiday_master_read"
       }
     },
     {
@@ -1789,10 +2116,12 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_COMMODITY_DERIVATIVES",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
+        "source": "https://nsearchives.nseindia.com/content/circulars/COM78146.pdf (NSE/COM/78146 dated 2026-12-23)",
         "holiday_name": "Muharram",
         "morning_session": "closed",
-        "evening_session": "open"
+        "evening_session": "open",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       }
     },
     {
@@ -1812,8 +2141,10 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_CURRENCY_DERIVATIVES",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
-        "holiday_name": "Muharram"
+        "source": "https://nsearchives.nseindia.com/content/circulars/CD78114.pdf (NSE/CD/78114 dated 2026-12-22)",
+        "holiday_name": "Muharram",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       }
     },
     {
@@ -1822,8 +2153,7 @@
       "category": "EXCHANGE_HOLIDAY",
       "impact": "EXTREME",
       "applies_to": [
-        "NSE_EQUITY",
-        "BSE_EQUITY"
+        "NSE_EQUITY"
       ],
       "start": "2027-06-16T00:00:00+05:30",
       "end": "2027-06-16T23:59:59+05:30",
@@ -1834,10 +2164,10 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_EQUITY",
-        "source": "https://nsearchives.nseindia.com/content/circulars/CMTR78111.pdf",
+        "source": "https://nsearchives.nseindia.com/content/circulars/CMTR78111.pdf (NSE/CMTR/78111 dated 2026-12-22)",
         "holiday_name": "Muharram",
-        "bse_mirrored_from_nse": true,
-        "bse_provenance_note": "Date mirrored from the NSE equity trading-holiday list (NSE/CMTR/78111). BSE's own notice for 2027, reported as issued on 2026-12-22, was not read here. Verify against the BSE notice before settlement use."
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       }
     },
     {
@@ -1857,8 +2187,10 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_EQUITY_DERIVATIVES",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
-        "holiday_name": "Muharram"
+        "source": "https://nsearchives.nseindia.com/content/circulars/FAOP78112.pdf (NSE/FAOP/78112 dated 2026-12-22)",
+        "holiday_name": "Muharram",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       }
     },
     {
@@ -1878,8 +2210,65 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_INTEREST_RATE_DERIVATIVES",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
-        "holiday_name": "Muharram"
+        "source": "https://www.nseindia.com/api/holiday-master?type=trading&year=2027 (NSE holiday master, IRD list, read 2026-12-26)",
+        "holiday_name": "Muharram",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_holiday_master_read"
+      }
+    },
+    {
+      "id": "BSE_EQUITY_HOLIDAY_20271029",
+      "name": "Bse Equity Holiday: Diwali Laxmi Pujan",
+      "category": "EXCHANGE_HOLIDAY",
+      "impact": "EXTREME",
+      "applies_to": [
+        "BSE_EQUITY"
+      ],
+      "start": "2027-10-29T00:00:00+05:30",
+      "end": "2027-10-29T23:59:59+05:30",
+      "policy": {
+        "action": "NO_NEW_TRADES",
+        "reason": "Diwali Laxmi Pujan holiday - market closed"
+      },
+      "metadata": {
+        "exchange": "BSE",
+        "segment": "BSE_EQUITY",
+        "source": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261222-8/20261222-8.pdf (BSE 20261222-8 dated 2026-12-22)",
+        "holiday_name": "Diwali Laxmi Pujan",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
+      }
+    },
+    {
+      "id": "BSE_EQUITY_MUHURAT_20271029",
+      "name": "BSE Muhurat Trading announced (Diwali Laxmi Pujan), timings not yet notified",
+      "category": "SPECIAL_TRADING_SESSION",
+      "impact": "LOW",
+      "applies_to": [
+        "BSE_EQUITY"
+      ],
+      "start": "2027-10-29T00:00:00+05:30",
+      "end": "2027-10-29T23:59:59+05:30",
+      "policy": {
+        "action": "NO_NEW_TRADES",
+        "reason": "Muhurat trading is announced; its timings are not yet notified, so no session is scheduled here"
+      },
+      "tags": [
+        "muhurat",
+        "diwali",
+        "special-session",
+        "timings-pending"
+      ],
+      "description": "The exchange has announced Muhurat Trading for this date and will notify the timings later. Regular sessions are closed. No Muhurat window is given until the exchange notifies one.",
+      "metadata": {
+        "exchange": "BSE",
+        "segment": "BSE_EQUITY",
+        "source": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261222-8/20261222-8.pdf (BSE 20261222-8 dated 2026-12-22)",
+        "status": "announced_timings_pending",
+        "timings_pending_exchange_circular": true,
+        "timings_provisional": false,
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       }
     },
     {
@@ -1899,9 +2288,42 @@
       "metadata": {
         "exchange": "MCX",
         "segment": "MCX",
-        "source": "https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-719-2026.pdf",
+        "source": "https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-719-2026.pdf (MCX/TRD/719/2026 dated 2026-12-22)",
         "holiday_name": "Diwali Laxmi Pujan",
-        "muhurat_note": "Muhurat trading will be conducted on 2027-10-29; timings are to be notified by the exchange and are not in this file."
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
+      }
+    },
+    {
+      "id": "MCX_MUHURAT_20271029",
+      "name": "MCX Muhurat Trading announced (Diwali Laxmi Pujan), timings not yet notified",
+      "category": "SPECIAL_TRADING_SESSION",
+      "impact": "LOW",
+      "applies_to": [
+        "MCX"
+      ],
+      "start": "2027-10-29T00:00:00+05:30",
+      "end": "2027-10-29T23:59:59+05:30",
+      "policy": {
+        "action": "NO_NEW_TRADES",
+        "reason": "Muhurat trading is announced; its timings are not yet notified, so no session is scheduled here"
+      },
+      "tags": [
+        "muhurat",
+        "diwali",
+        "special-session",
+        "timings-pending"
+      ],
+      "description": "The exchange has announced Muhurat Trading for this date and will notify the timings later. Regular sessions are closed. No Muhurat window is given until the exchange notifies one.",
+      "metadata": {
+        "exchange": "MCX",
+        "segment": "MCX",
+        "source": "https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-719-2026.pdf (MCX/TRD/719/2026 dated 2026-12-22)",
+        "status": "announced_timings_pending",
+        "timings_pending_exchange_circular": true,
+        "timings_provisional": false,
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       }
     },
     {
@@ -1921,8 +2343,10 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_CORPORATE_BONDS",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
-        "holiday_name": "Diwali Laxmi Pujan*"
+        "source": "https://www.nseindia.com/api/holiday-master?type=trading&year=2027 (NSE holiday master, CBM list, read 2026-12-26)",
+        "holiday_name": "Diwali Laxmi Pujan*",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_holiday_master_read"
       }
     },
     {
@@ -1942,9 +2366,42 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_COMMODITY_DERIVATIVES",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
+        "source": "https://nsearchives.nseindia.com/content/circulars/COM78146.pdf (NSE/COM/78146 dated 2026-12-23)",
         "holiday_name": "Diwali Laxmi Pujan*",
-        "muhurat_note": "Muhurat trading will be conducted on 2027-10-29; timings are to be notified by the exchange and are not in this file."
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
+      }
+    },
+    {
+      "id": "NSE_COMMODITY_MUHURAT_20271029",
+      "name": "NSE Muhurat Trading announced (Diwali Laxmi Pujan), timings not yet notified",
+      "category": "SPECIAL_TRADING_SESSION",
+      "impact": "LOW",
+      "applies_to": [
+        "NSE_COMMODITY_DERIVATIVES"
+      ],
+      "start": "2027-10-29T00:00:00+05:30",
+      "end": "2027-10-29T23:59:59+05:30",
+      "policy": {
+        "action": "NO_NEW_TRADES",
+        "reason": "Muhurat trading is announced; its timings are not yet notified, so no session is scheduled here"
+      },
+      "tags": [
+        "muhurat",
+        "diwali",
+        "special-session",
+        "timings-pending"
+      ],
+      "description": "The exchange has announced Muhurat Trading for this date and will notify the timings later. Regular sessions are closed. No Muhurat window is given until the exchange notifies one.",
+      "metadata": {
+        "exchange": "NSE",
+        "segment": "NSE_COMMODITY_DERIVATIVES",
+        "source": "https://nsearchives.nseindia.com/content/circulars/COM78146.pdf (NSE/COM/78146 dated 2026-12-23)",
+        "status": "announced_timings_pending",
+        "timings_pending_exchange_circular": true,
+        "timings_provisional": false,
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       }
     },
     {
@@ -1964,8 +2421,42 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_CURRENCY_DERIVATIVES",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
-        "holiday_name": "Diwali Laxmi Pujan*"
+        "source": "https://nsearchives.nseindia.com/content/circulars/CD78114.pdf (NSE/CD/78114 dated 2026-12-22)",
+        "holiday_name": "Diwali Laxmi Pujan*",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
+      }
+    },
+    {
+      "id": "NSE_CURRENCY_MUHURAT_20271029",
+      "name": "NSE Muhurat Trading announced (Diwali Laxmi Pujan), timings not yet notified",
+      "category": "SPECIAL_TRADING_SESSION",
+      "impact": "LOW",
+      "applies_to": [
+        "NSE_CURRENCY_DERIVATIVES"
+      ],
+      "start": "2027-10-29T00:00:00+05:30",
+      "end": "2027-10-29T23:59:59+05:30",
+      "policy": {
+        "action": "NO_NEW_TRADES",
+        "reason": "Muhurat trading is announced; its timings are not yet notified, so no session is scheduled here"
+      },
+      "tags": [
+        "muhurat",
+        "diwali",
+        "special-session",
+        "timings-pending"
+      ],
+      "description": "The exchange has announced Muhurat Trading for this date and will notify the timings later. Regular sessions are closed. No Muhurat window is given until the exchange notifies one.",
+      "metadata": {
+        "exchange": "NSE",
+        "segment": "NSE_CURRENCY_DERIVATIVES",
+        "source": "https://nsearchives.nseindia.com/content/circulars/CD78114.pdf (NSE/CD/78114 dated 2026-12-22)",
+        "status": "announced_timings_pending",
+        "timings_pending_exchange_circular": true,
+        "timings_provisional": false,
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       }
     },
     {
@@ -1974,8 +2465,7 @@
       "category": "EXCHANGE_HOLIDAY",
       "impact": "EXTREME",
       "applies_to": [
-        "NSE_EQUITY",
-        "BSE_EQUITY"
+        "NSE_EQUITY"
       ],
       "start": "2027-10-29T00:00:00+05:30",
       "end": "2027-10-29T23:59:59+05:30",
@@ -1986,10 +2476,42 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_EQUITY",
-        "source": "https://nsearchives.nseindia.com/content/circulars/CMTR78111.pdf",
+        "source": "https://nsearchives.nseindia.com/content/circulars/CMTR78111.pdf (NSE/CMTR/78111 dated 2026-12-22)",
         "holiday_name": "Diwali Laxmi Pujan*",
-        "bse_mirrored_from_nse": true,
-        "bse_provenance_note": "Date mirrored from the NSE equity trading-holiday list (NSE/CMTR/78111). BSE's own notice for 2027, reported as issued on 2026-12-22, was not read here. Verify against the BSE notice before settlement use."
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
+      }
+    },
+    {
+      "id": "NSE_EQUITY_MUHURAT_20271029",
+      "name": "NSE Muhurat Trading announced (Diwali Laxmi Pujan), timings not yet notified",
+      "category": "SPECIAL_TRADING_SESSION",
+      "impact": "LOW",
+      "applies_to": [
+        "NSE_EQUITY"
+      ],
+      "start": "2027-10-29T00:00:00+05:30",
+      "end": "2027-10-29T23:59:59+05:30",
+      "policy": {
+        "action": "NO_NEW_TRADES",
+        "reason": "Muhurat trading is announced; its timings are not yet notified, so no session is scheduled here"
+      },
+      "tags": [
+        "muhurat",
+        "diwali",
+        "special-session",
+        "timings-pending"
+      ],
+      "description": "The exchange has announced Muhurat Trading for this date and will notify the timings later. Regular sessions are closed. No Muhurat window is given until the exchange notifies one.",
+      "metadata": {
+        "exchange": "NSE",
+        "segment": "NSE_EQUITY",
+        "source": "https://nsearchives.nseindia.com/content/circulars/CMTR78111.pdf (NSE/CMTR/78111 dated 2026-12-22)",
+        "status": "announced_timings_pending",
+        "timings_pending_exchange_circular": true,
+        "timings_provisional": false,
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       }
     },
     {
@@ -2009,8 +2531,42 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_EQUITY_DERIVATIVES",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
-        "holiday_name": "Diwali Laxmi Pujan*"
+        "source": "https://nsearchives.nseindia.com/content/circulars/FAOP78112.pdf (NSE/FAOP/78112 dated 2026-12-22)",
+        "holiday_name": "Diwali Laxmi Pujan*",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
+      }
+    },
+    {
+      "id": "NSE_FNO_MUHURAT_20271029",
+      "name": "NSE Muhurat Trading announced (Diwali Laxmi Pujan), timings not yet notified",
+      "category": "SPECIAL_TRADING_SESSION",
+      "impact": "LOW",
+      "applies_to": [
+        "NSE_EQUITY_DERIVATIVES"
+      ],
+      "start": "2027-10-29T00:00:00+05:30",
+      "end": "2027-10-29T23:59:59+05:30",
+      "policy": {
+        "action": "NO_NEW_TRADES",
+        "reason": "Muhurat trading is announced; its timings are not yet notified, so no session is scheduled here"
+      },
+      "tags": [
+        "muhurat",
+        "diwali",
+        "special-session",
+        "timings-pending"
+      ],
+      "description": "The exchange has announced Muhurat Trading for this date and will notify the timings later. Regular sessions are closed. No Muhurat window is given until the exchange notifies one.",
+      "metadata": {
+        "exchange": "NSE",
+        "segment": "NSE_EQUITY_DERIVATIVES",
+        "source": "https://nsearchives.nseindia.com/content/circulars/FAOP78112.pdf (NSE/FAOP/78112 dated 2026-12-22)",
+        "status": "announced_timings_pending",
+        "timings_pending_exchange_circular": true,
+        "timings_provisional": false,
+        "verified_on": "2026-12-26",
+        "verification": "exchange_document_read"
       }
     },
     {
@@ -2030,9 +2586,220 @@
       "metadata": {
         "exchange": "NSE",
         "segment": "NSE_INTEREST_RATE_DERIVATIVES",
-        "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
-        "holiday_name": "Diwali Laxmi Pujan*"
+        "source": "https://www.nseindia.com/api/holiday-master?type=trading&year=2027 (NSE holiday master, IRD list, read 2026-12-26)",
+        "holiday_name": "Diwali Laxmi Pujan*",
+        "verified_on": "2026-12-26",
+        "verification": "exchange_holiday_master_read"
       }
+    }
+  ],
+  "weekend_holidays": [
+    {
+      "date": "2027-03-06",
+      "name": "Mahashivratri",
+      "note": "Falls on a weekend; reference only, not an event."
+    },
+    {
+      "date": "2027-05-01",
+      "name": "Maharashtra Day",
+      "note": "Falls on a weekend; reference only, not an event."
+    },
+    {
+      "date": "2027-08-15",
+      "name": "Independence Day",
+      "note": "Falls on a weekend; reference only, not an event."
+    },
+    {
+      "date": "2027-09-04",
+      "name": "Ganesh Chaturthi",
+      "note": "Falls on a weekend; reference only, not an event."
+    },
+    {
+      "date": "2027-10-02",
+      "name": "Mahatma Gandhi Jayanti",
+      "note": "Falls on a weekend; reference only, not an event."
+    },
+    {
+      "date": "2027-10-09",
+      "name": "Dussehra",
+      "note": "Falls on a weekend; reference only, not an event."
+    },
+    {
+      "date": "2027-10-30",
+      "name": "Diwali-Balipratipada",
+      "note": "Falls on a weekend; reference only, not an event."
+    },
+    {
+      "date": "2027-11-14",
+      "name": "Prakash Gurpurb Sri Guru Nanak Dev",
+      "note": "Falls on a weekend; reference only, not an event."
+    },
+    {
+      "date": "2027-12-25",
+      "name": "Christmas",
+      "note": "Falls on a weekend; reference only, not an event."
+    }
+  ],
+  "source_register": [
+    {
+      "key": "nse_cm",
+      "reference": "NSE/CMTR/78111",
+      "dated": "2026-12-22",
+      "url": "https://nsearchives.nseindia.com/content/circulars/CMTR78111.pdf",
+      "scope": "NSE capital market (equity cash) trading holidays",
+      "sha256": "67179449b20e0a7d1666b654b527a152fee7afe3fbf1acc21871be9722b9f73a",
+      "read_on": "2026-12-26",
+      "verification": "exchange_document_read"
+    },
+    {
+      "key": "nse_fo",
+      "reference": "NSE/FAOP/78112",
+      "dated": "2026-12-22",
+      "url": "https://nsearchives.nseindia.com/content/circulars/FAOP78112.pdf",
+      "scope": "NSE equity derivatives trading holidays",
+      "sha256": "e1253f0aafd0aa14ad1ab222eb2b50a7ca0f667f493b842043447cacfcfc8897",
+      "read_on": "2026-12-26",
+      "verification": "exchange_document_read"
+    },
+    {
+      "key": "nse_cd",
+      "reference": "NSE/CD/78114",
+      "dated": "2026-12-22",
+      "url": "https://nsearchives.nseindia.com/content/circulars/CD78114.pdf",
+      "scope": "NSE currency derivatives trading holidays",
+      "sha256": "0886e267501ebee63ee4e63206afa934745398da61e9c2c07e5191a74be2f38e",
+      "read_on": "2026-12-26",
+      "verification": "exchange_document_read"
+    },
+    {
+      "key": "nse_ds",
+      "reference": "NSE/DS/78120",
+      "dated": "2026-12-22",
+      "url": "https://nsearchives.nseindia.com/content/circulars/DS78120.pdf",
+      "scope": "NSE debt segment trading holidays (read; no segment of this name in the package)",
+      "sha256": "61c0735e04d2dde5b836c5793b6a5c482ed8aa995cfa4a7189aad98d3efefac3",
+      "read_on": "2026-12-26",
+      "verification": "exchange_document_read"
+    },
+    {
+      "key": "nse_com",
+      "reference": "NSE/COM/78146",
+      "dated": "2026-12-23",
+      "url": "https://nsearchives.nseindia.com/content/circulars/COM78146.pdf",
+      "scope": "NSE commodity derivatives trading holidays and sessions",
+      "sha256": "f47d796e3a7ae62fe6b6ec0932156694d2ac293b5b3eb828ab5f6df0fd2d08be",
+      "read_on": "2026-12-26",
+      "verification": "exchange_document_read"
+    },
+    {
+      "key": "nse_mf",
+      "reference": "NSE/NMFTM/78143",
+      "dated": "2026-12-23",
+      "url": "https://nsearchives.nseindia.com/content/circulars/NMF78143.pdf",
+      "scope": "NSE MF Invest platform holidays (read; not in the package)",
+      "sha256": "92a192ec8df6eb703e91aba0b1351006fa13c586179ef13fa5f862d739f30024",
+      "read_on": "2026-12-26",
+      "verification": "exchange_document_read"
+    },
+    {
+      "key": "ncl_slbs_txn",
+      "reference": "NCL/CMPT/78124",
+      "dated": "2026-12-22",
+      "url": "https://nsearchives.nseindia.com/content/circulars/CMPT78124.pdf",
+      "scope": "SLBS transaction holidays (read; not in the package)",
+      "sha256": "fe1e359bf6e7baf4b8883d49cdfc60ac096ace461f72374190424de9a3c7e317",
+      "read_on": "2026-12-26",
+      "verification": "exchange_document_read"
+    },
+    {
+      "key": "ncl_cm_settlement",
+      "reference": "NCL/CMPT/78129",
+      "dated": "2026-12-22",
+      "url": "https://nsearchives.nseindia.com/content/circulars/CMPT78129.pdf",
+      "scope": "CM settlement holidays",
+      "sha256": "a32449899069133ef26b77f628caad0e60935a4fcde3919bbc809f3e1c25b0e8",
+      "read_on": "2026-12-26",
+      "verification": "exchange_document_read"
+    },
+    {
+      "key": "ncl_fo_settlement",
+      "reference": "NCL/CMPT/78136",
+      "dated": "2026-12-22",
+      "url": "https://nsearchives.nseindia.com/content/circulars/CMPT78136.pdf",
+      "scope": "F&O settlement holidays. The circular's header is printed 'December 22, 2027'; it was issued with the other notices of 22 December 2026",
+      "sha256": "fdff0963883837b47705832a3d5621dd05d936dff56a3e942b99a0074adbee5d",
+      "read_on": "2026-12-26",
+      "verification": "exchange_document_read"
+    },
+    {
+      "key": "ncl_cd_settlement",
+      "reference": "NCL/CD/78137",
+      "dated": "2026-12-22",
+      "url": "https://nsearchives.nseindia.com/content/circulars/CD78137.pdf",
+      "scope": "Currency derivatives settlement holidays",
+      "sha256": "3bf191e9afa13470b45a0403d7899477887a9e8c969456c7b73915b2a5239dac",
+      "read_on": "2026-12-26",
+      "verification": "exchange_document_read"
+    },
+    {
+      "key": "ncl_slbs_settlement",
+      "reference": "NCL/CMPT/78132",
+      "dated": "2026-12-22",
+      "url": "https://nsearchives.nseindia.com/content/circulars/CMPT78132.pdf",
+      "scope": "SLBS settlement holidays (read; not in the package)",
+      "sha256": "01ba0befcdfdc2ae4ac7b0c797c6c3d51ec419a3e192f4173b1fb15e3c97d11e",
+      "read_on": "2026-12-26",
+      "verification": "exchange_document_read"
+    },
+    {
+      "key": "bse_eq",
+      "reference": "BSE 20261222-8",
+      "dated": "2026-12-22",
+      "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261222-8/20261222-8.pdf",
+      "scope": "BSE equity and equity derivatives trading holidays",
+      "sha256": "fd86ced062c504e0ddae0fff9a822d612c415df327d29a1a8f6f3b20051e9678",
+      "read_on": "2026-12-26",
+      "verification": "exchange_document_read"
+    },
+    {
+      "key": "bse_cd_debt",
+      "reference": "BSE 20261222-18",
+      "dated": "2026-12-22",
+      "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261222-18/20261222-18.pdf",
+      "scope": "BSE currency derivatives, interest rate derivatives and debt (NDS-RST, tri-party repo) holidays (read; not in the package)",
+      "sha256": "2d97a9381a29bd9cd94d234c380fd85f805472f766e1936288674258b36a01fb",
+      "read_on": "2026-12-26",
+      "verification": "exchange_document_read"
+    },
+    {
+      "key": "bse_com",
+      "reference": "BSE 20261222-34",
+      "dated": "2026-12-22",
+      "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261222-34/20261222-34.pdf",
+      "scope": "BSE commodity derivatives and EGR holidays (read; not in the package). Good Friday is printed as 26-Mar-27, Friday, in the original",
+      "sha256": "520a54e89dfc27cae742d55b28fda95aa6813913e16428fecd1ca81d07c4199d",
+      "read_on": "2026-12-26",
+      "verification": "exchange_document_read"
+    },
+    {
+      "key": "bse_mf",
+      "reference": "BSE 20261222-50",
+      "dated": "2026-12-22",
+      "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261222-50/20261222-50.pdf",
+      "scope": "BSE StAR MF holidays (read; not in the package)",
+      "sha256": "f7445a00efcc289ce0ce2b9fd4f11326b4fef5cd3722e32de2a80a3b39bca406",
+      "read_on": "2026-12-26",
+      "verification": "exchange_document_read"
+    },
+    {
+      "key": "mcx",
+      "reference": "MCX/TRD/719/2026",
+      "dated": "2026-12-22",
+      "url": "https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-719-2026.pdf",
+      "scope": "MCX trading holidays and sessions",
+      "sha256": "0d2fb1729c1d19567a2833110b8d17507f8629c432a22c6db3093a100378f688",
+      "read_on": "2026-12-26",
+      "verification": "exchange_document_read"
     }
   ],
   "market_sessions": {
@@ -2583,15 +3350,31 @@
   "sources": {
     "nse_holiday_snapshot": "https://www.nseindia.com/resources/exchange-communication-holidays",
     "nse_holiday_master_2027": "https://www.nseindia.com/api/holiday-master?type=trading&year=2027",
-    "nse_cm_holiday_circular_2027": "https://nsearchives.nseindia.com/content/circulars/CMTR78111.pdf (NSE/CMTR/78111 dated 2026-12-22, circular ref 173/2026)",
-    "mcx_holiday_circular_2027": "https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-719-2026.pdf (MCX/TRD/719/2026 dated 2026-12-22)",
     "mcx_holiday_snapshot": "https://www.mcxindia.com/market-operations/trading-surveillance/trading-holidays",
     "bse_holiday_snapshot": "https://www.bseindia.com/static/markets/marketinfo/listholi.aspx",
     "nse_commodity_winter_hours": "https://nsearchives.nseindia.com/content/circulars/COM76446.pdf",
     "mcx_winter_close_circular": "https://www.mcxindia.com/docs/default-source/circulars/english/2026/september/circular-550--2026.pdf",
-    "holiday_audit_note_2027": "Checked 2026-12-26. Equity cash and equity derivatives: 10 weekday holidays, NSE/CMTR/78111 and the NSE holiday master (CM and FO) agree. Currency derivatives, interest rate derivatives and corporate bonds: 14 weekday holidays from the NSE holiday master (CD, IRD and CBM lists agree); the extra four are 2027-02-19, 2027-04-01, 2027-04-07 and 2027-05-20. Commodities: MCX/TRD/719/2026 and the NSE COM list give the same 11 weekday dates and sessions: 2027-01-01 morning only; 2027-01-26, 2027-03-26 and 2027-10-29 closed; seven days evening only. BSE equity dates are mirrored from NSE; the BSE notice was not read. The MCX holiday web page still showed only 2026 on this date.",
-    "evening_close_2027_note": "Evening-only commodity days close 23:55 up to 2027-03-12 (winter hours, NSE/COM/76446 and MCX/TRD/550/2026) and 23:30 from 2027-03-15 while US daylight saving is in effect (it starts 2027-03-14).",
-    "muhurat_2027_note": "Muhurat trading will be conducted on 2027-10-29; timings are to be notified by the exchange and are not in this file."
+    "circular_2027_nse_cm": "https://nsearchives.nseindia.com/content/circulars/CMTR78111.pdf (NSE/CMTR/78111 dated 2026-12-22; sha256 67179449b20e0a7d1666b654b527a152fee7afe3fbf1acc21871be9722b9f73a; read 2026-12-26)",
+    "circular_2027_nse_fo": "https://nsearchives.nseindia.com/content/circulars/FAOP78112.pdf (NSE/FAOP/78112 dated 2026-12-22; sha256 e1253f0aafd0aa14ad1ab222eb2b50a7ca0f667f493b842043447cacfcfc8897; read 2026-12-26)",
+    "circular_2027_nse_cd": "https://nsearchives.nseindia.com/content/circulars/CD78114.pdf (NSE/CD/78114 dated 2026-12-22; sha256 0886e267501ebee63ee4e63206afa934745398da61e9c2c07e5191a74be2f38e; read 2026-12-26)",
+    "circular_2027_nse_ds": "https://nsearchives.nseindia.com/content/circulars/DS78120.pdf (NSE/DS/78120 dated 2026-12-22; sha256 61c0735e04d2dde5b836c5793b6a5c482ed8aa995cfa4a7189aad98d3efefac3; read 2026-12-26)",
+    "circular_2027_nse_com": "https://nsearchives.nseindia.com/content/circulars/COM78146.pdf (NSE/COM/78146 dated 2026-12-23; sha256 f47d796e3a7ae62fe6b6ec0932156694d2ac293b5b3eb828ab5f6df0fd2d08be; read 2026-12-26)",
+    "circular_2027_nse_mf": "https://nsearchives.nseindia.com/content/circulars/NMF78143.pdf (NSE/NMFTM/78143 dated 2026-12-23; sha256 92a192ec8df6eb703e91aba0b1351006fa13c586179ef13fa5f862d739f30024; read 2026-12-26)",
+    "circular_2027_ncl_slbs_txn": "https://nsearchives.nseindia.com/content/circulars/CMPT78124.pdf (NCL/CMPT/78124 dated 2026-12-22; sha256 fe1e359bf6e7baf4b8883d49cdfc60ac096ace461f72374190424de9a3c7e317; read 2026-12-26)",
+    "circular_2027_ncl_cm_settlement": "https://nsearchives.nseindia.com/content/circulars/CMPT78129.pdf (NCL/CMPT/78129 dated 2026-12-22; sha256 a32449899069133ef26b77f628caad0e60935a4fcde3919bbc809f3e1c25b0e8; read 2026-12-26)",
+    "circular_2027_ncl_fo_settlement": "https://nsearchives.nseindia.com/content/circulars/CMPT78136.pdf (NCL/CMPT/78136 dated 2026-12-22; sha256 fdff0963883837b47705832a3d5621dd05d936dff56a3e942b99a0074adbee5d; read 2026-12-26)",
+    "circular_2027_ncl_cd_settlement": "https://nsearchives.nseindia.com/content/circulars/CD78137.pdf (NCL/CD/78137 dated 2026-12-22; sha256 3bf191e9afa13470b45a0403d7899477887a9e8c969456c7b73915b2a5239dac; read 2026-12-26)",
+    "circular_2027_ncl_slbs_settlement": "https://nsearchives.nseindia.com/content/circulars/CMPT78132.pdf (NCL/CMPT/78132 dated 2026-12-22; sha256 01ba0befcdfdc2ae4ac7b0c797c6c3d51ec419a3e192f4173b1fb15e3c97d11e; read 2026-12-26)",
+    "circular_2027_bse_eq": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261222-8/20261222-8.pdf (BSE 20261222-8 dated 2026-12-22; sha256 fd86ced062c504e0ddae0fff9a822d612c415df327d29a1a8f6f3b20051e9678; read 2026-12-26)",
+    "circular_2027_bse_cd_debt": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261222-18/20261222-18.pdf (BSE 20261222-18 dated 2026-12-22; sha256 2d97a9381a29bd9cd94d234c380fd85f805472f766e1936288674258b36a01fb; read 2026-12-26)",
+    "circular_2027_bse_com": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261222-34/20261222-34.pdf (BSE 20261222-34 dated 2026-12-22; sha256 520a54e89dfc27cae742d55b28fda95aa6813913e16428fecd1ca81d07c4199d; read 2026-12-26)",
+    "circular_2027_bse_mf": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261222-50/20261222-50.pdf (BSE 20261222-50 dated 2026-12-22; sha256 f7445a00efcc289ce0ce2b9fd4f11326b4fef5cd3722e32de2a80a3b39bca406; read 2026-12-26)",
+    "circular_2027_mcx": "https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-719-2026.pdf (MCX/TRD/719/2026 dated 2026-12-22; sha256 0d2fb1729c1d19567a2833110b8d17507f8629c432a22c6db3093a100378f688; read 2026-12-26)",
+    "holiday_audit_note_2027": "Read directly from the exchanges on 2026-12-26 and reconciled with an independent check list: equity cash and equity derivatives (NSE and BSE) close on the same 10 weekdays; currency derivatives close on 14 (those 10 plus 2027-02-19, 2027-04-01, 2027-04-07, 2027-05-20), as do IRD and corporate bonds on the NSE holiday master; MCX and NSE commodity derivatives: 2027-01-01 morning only, 2027-01-26, 2027-03-26 and 2027-10-29 closed, seven days evening only. No difference was found.",
+    "settlement_2027_note": "NSE Clearing's CM, F&O and currency settlement circulars (NCL/CMPT/78129, NCL/CMPT/78136, NCL/CD/78137) list the same 14 weekday settlement holidays as the currency derivatives trading list, which is the list the package's settlement helpers read.",
+    "evening_close_2027_note": "Evening-only commodity days close 23:55 up to 2027-03-12 (winter hours, NSE/COM/76446 and MCX/TRD/550/2026) and 23:30 from 2027-03-15 while US daylight saving is in effect (it starts 2027-03-14). The circulars give the evening session as 5 PM to 11:30/11:55 PM; the close depends on the contract and the season.",
+    "muhurat_2027_note": "Muhurat Trading on 2027-10-29 is announced by NSE (CM, F&O, currency, commodity), BSE (equity) and MCX, with timings to be notified. It is recorded as an announcement without a session until the timings are notified.",
+    "union_budget_note": "1 February is the Union Budget day. Exchanges announce any special or changed session close to the date, including on a weekend or holiday. No 2027 Budget session is in this file; check the exchange circulars in the second week of January."
   },
   "session_rules": {
     "NSE_COMMODITY_DERIVATIVES": [
@@ -2791,6 +3574,10 @@
     {
       "at": "2026-12-26",
       "change": "New file for 2027: exchange holidays for every segment, from the 2027 NSE and MCX notices of 2026-12-22."
+    },
+    {
+      "at": "2026-12-26",
+      "change": "Reconciled the same day against every 2027 circular read directly (NSE, NSE Clearing, BSE, MCX): no date or session changed. BSE equity now has its own events from BSE notice 20261222-8 instead of a copy of NSE; every event names its own circular; Muhurat 2027-10-29 added as an announcement without a session; weekend holidays and a source register added."
     }
   ]
 }

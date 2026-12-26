@@ -79,6 +79,17 @@ global list but missing from a venue's own list (the per-venue list wins, so it
 would silently do nothing), a day that is both a full closure and a half-day, and
 a date in the wrong year's file. Each of those has actually happened here.
 
+## Yearly checks
+
+- **October onward:** the exchanges publish next year's holidays in December. Add the year from the circulars of
+  NSE, NSE Clearing, BSE and MCX, read from the exchanges themselves, and record each circular in the year file's
+  `source_register`.
+- **Second week of January:** 1 February is the Union Budget day. The exchanges announce a special or changed
+  session for it close to the date, also when it falls on a weekend or a holiday. Check their circulars for the
+  1 February timings and add the session when it is notified.
+- **When Muhurat timings are notified** (usually October): replace the year's Muhurat announcement events, which
+  carry no session, with the notified sessions.
+
 ## Corrections
 
 A wrong date makes someone's settlement job run on a day the market was shut. It
