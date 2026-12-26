@@ -1,10 +1,10 @@
 {
-  "dataset_version": "2026.12.26.3",
+  "dataset_version": "2026.12.26.4",
   "files": {
-    "holidays_2026.json": "85f13f631a9519231266f758b7506048068ac00c70668a1ec05f1c576185defd",
+    "holidays_2026.json": "1107a9fb27c8e040a4989b1c301bea63dac9c545f66fef32a8a58441c8ceb03b",
     "holidays_2027.json": "509816f8fdd96a93396a78bdcb38fda2a177374311875bdf208ade9a6be2dec6"
   },
-  "last_updated": "2026-12-26T04:53:13+00:00",
+  "last_updated": "2026-12-26T05:11:42+00:00",
   "next_review_date": "2027-10-01",
   "note": "Every file must verify against its hash before any is adopted. A partial adoption is how a 105-byte delta overwrote a larger data file on 2026-06-26.",
   "schema_version": 1,
