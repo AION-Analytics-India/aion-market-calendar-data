@@ -5,3 +5,5 @@ Official Nasdaq Baltic 2026 review -> ingest/sources/nasdaq_baltic_2026.json -> 
 CI uses ingest/schema_gate.py with the checked-in JSON Schemas. The Indian sources schema accepts the already published name-to-string mapping as well as historical string lists. No Indian payload, consumer, or release change.
 
 LICENSE: MIT, the same text as the calendar packages, added 10 December 2026. It covers the data and code in this repository, which the README already described as MIT licensed.
+
+Indian 2027 data, added 26 December 2026: in/holidays_2027.json (exchange holidays for every Indian segment, from the NSE and MCX notices of 22 December 2026 and the NSE holiday master) beside in/holidays_2026.json, both listed in in/manifest.json. Written as Indian event objects by a one-off build from the saved exchange sources, then sealed with python -m ingest publish --no-push --package in. Same consumers and the same refresh path; no new feed, code or dependency.
